@@ -1,0 +1,1 @@
+[Dawid Olko](https://dawidolko.pl) · Licence: [MIT for the Docker setup, GPL-2.0-or-later for the WordPress themes and plugins](https://github.com/dawidolko/Wordpress-Cinema-Docker/blob/main/LICENSE) · Support: [GitHub Sponsors](https://github.com/sponsors/dawidolko) · [Buy Coffee](https://buycoffee.to/dawidolko)
