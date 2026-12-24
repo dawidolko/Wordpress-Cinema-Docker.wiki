@@ -36,6 +36,7 @@ This repository has parts under different licences (see [LICENSE](https://github
 ## Pages
 
 - [[Getting Started|Getting-Started]]
+- [[Architecture]]
 - [[Deployment]]
 - [[FAQ]]
 - [[Support]]
