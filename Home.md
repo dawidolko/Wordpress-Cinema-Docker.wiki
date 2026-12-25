@@ -1,5 +1,7 @@
 # WordPress Cinema (Docker)
 
+![WordPress Cinema (Docker): a picture of the project above a band with its logo, its name and dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/Wordpress-Cinema-Docker/images/banner.jpg)
+
 A cinema website built on WordPress and run with Docker Compose, made as a project for learning Docker and WordPress. `docker compose up` starts WordPress on port 8080 and MySQL 8 next to it. Only `wp-content` (themes, plugins, uploads, languages) is kept in the repository and mounted into the container; WordPress core comes from the official image.
 
 The site uses the **Cinema House** theme by pewilliams ([Ovation Themes](https://www.ovationthemes.com/)), which the repository adds an accessibility panel to, with WooCommerce and related plugins for selling tickets and Presto Player for trailers. The README describes a film slider, the repertoire with showtimes, trailers, family and school screenings, accounts and a booking form.
